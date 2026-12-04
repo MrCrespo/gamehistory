@@ -1,0 +1,8 @@
+.rolagem { overflow-x: auto; }
+.tabela { width: 100%; border-collapse: collapse; background: #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); color: #333; }
+.tabela th, .tabela td { padding: 1rem; text-align: left; border-bottom: 1px solid #ddd; }
+.tabela th { background: #222; color: #fff; }
+.acoes { white-space: nowrap; }
+.editar, .excluir { color: white; padding: 0.4rem 0.8rem; border: none; border-radius: 4px; font-size: 0.9rem; cursor: pointer; }
+.editar { background: #007bff; margin-right: 0.5rem; }
+.excluir { background: #dc3545; }

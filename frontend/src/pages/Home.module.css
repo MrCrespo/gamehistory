@@ -1,0 +1,10 @@
+.container { max-width: 1200px; margin: 0 auto; padding: 40px 20px; }
+.hero { text-align: center; padding: 40px 20px 60px; }
+.hero h1 { font-size: 3rem; font-weight: 800; margin-bottom: 15px; color: #ffffff; }
+.hero p { color: #94a3b8; font-size: 1.1rem; max-width: 600px; margin: 0 auto; line-height: 1.6; }
+.secao { font-size: 1.5rem; font-weight: 700; border-bottom: 1px solid #1e293b; padding-bottom: 15px; margin: 40px 0 25px; color: #f8fafc; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+.card { background: #1e293b; border: 1px solid #334155; padding: 25px; border-radius: 12px; text-decoration: none; transition: all 0.2s; text-align: left; display: flex; flex-direction: column; justify-content: center; min-height: 130px; }
+.card:hover { transform: translateY(-3px); border-color: #64748b; background: #27354f; }
+.card h3 { color: #ffffff; margin-bottom: 10px; font-size: 1.1rem; line-height: 1.3; }
+.card p { color: #94a3b8; font-size: 0.9rem; line-height: 1.5; }

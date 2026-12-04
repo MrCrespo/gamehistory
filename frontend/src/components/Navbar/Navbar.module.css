@@ -1,0 +1,5 @@
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 20px 5%; background-color: #0b0f19; border-bottom: 1px solid #1e293b; }
+.brand { font-size: 24px; font-weight: 800; color: #818cf8; text-decoration: none; letter-spacing: -0.5px; }
+.actions { display: flex; gap: 15px; }
+.btn { display: flex; align-items: center; gap: 8px; background: transparent; color: #f8fafc; border: 1px solid #334155; padding: 8px 16px; border-radius: 6px; text-decoration: none; transition: all 0.2s; font-weight: 500; font-size: 14px; cursor: pointer; }
+.btn:hover { background: #1e293b; border-color: #475569; }

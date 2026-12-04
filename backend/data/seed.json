@@ -1,0 +1,1714 @@
+{
+  "categorias": [
+    {
+      "slug": "geracao2",
+      "ordem": 0,
+      "titulo_pagina": "1ª e 2ª Gerações (O Berço dos Consoles)",
+      "titulo_aba": "1ª e 2ª Gerações - GameHistory",
+      "rotulo_plataforma": null,
+      "rotulo_metrica": "Vendas",
+      "paragrafos": [
+        {
+          "texto": "Para a primeira geração (1972–1977), não existe uma lista de \"jogos mais vendidos\" porque o modelo de venda de cartuchos individuais ainda não existia.",
+          "italico": false
+        },
+        {
+          "texto": "Consoles como o Magnavox Odyssey (o primeiro do mundo) e os diversos clones de Pong (da Atari e outras empresas) vinham com os jogos embutidos no próprio hardware. Você comprava o console e a biblioteca de jogos inteira já estava soldada na placa. O grande fenômeno de vendas dessa época foi indiscutivelmente o Pong, que vendeu centenas de milhares de máquinas domésticas e popularizou os videogames na sala de estar.",
+          "italico": false
+        },
+        {
+          "texto": "A história muda na segunda geração (1976–1983), liderada de forma esmagadora pelo Atari 2600. Foi aqui que o conceito de cartuchos intercambiáveis se popularizou, criando o mercado de softwares como o conhecemos hoje.",
+          "italico": false
+        }
+      ]
+    },
+    {
+      "slug": "geracao3",
+      "ordem": 1,
+      "titulo_pagina": "3ª Geração (8-bit: NES, Master System)",
+      "titulo_aba": "3ª Geração - GameHistory",
+      "rotulo_plataforma": null,
+      "rotulo_metrica": "Vendas",
+      "paragrafos": [
+        {
+          "texto": "A terceira geração de consoles (a era dos 8-bits) foi um monopólio quase absoluto da Nintendo. Como o NES (Nintendinho) vendeu mais de 61 milhões de unidades globalmente (superando de longe o Sega Master System e o Atari 7800), todos os 10 jogos mais vendidos daquela geração pertencem a ele.",
+          "italico": false
+        },
+        {
+          "texto": "Como a Nintendo dominava o hardware e controlava rigorosamente o que era publicado em seu console, um detalhe chama a atenção: todos os 10 jogos foram desenvolvidos internamente pelas equipes da própria Nintendo (principalmente as divisões R&D1 e R&D4).",
+          "italico": false
+        },
+        {
+          "texto": "*Nota: A versão de Tetris que vendeu 8 milhões de cópias no NES foi desenvolvida pela própria Nintendo com base no design original de Alexey Pajitnov, após uma longa e famosa disputa de direitos autorais.",
+          "italico": true
+        }
+      ]
+    },
+    {
+      "slug": "geracao4",
+      "ordem": 2,
+      "titulo_pagina": "4ª Geração (16-bit: SNES, Mega Drive)",
+      "titulo_aba": "4ª Geração - GameHistory",
+      "rotulo_plataforma": null,
+      "rotulo_metrica": "Vendas",
+      "paragrafos": [
+        {
+          "texto": "A quarta geração (era dos 16-bits) marcou o início da famosa \"Guerra dos Consoles\" e o fim do monopólio absoluto da Nintendo. A Sega conseguiu quebrar essa barreira com a franquia Sonic, mas o Super Nintendo (SNES) ainda manteve a liderança do mercado, emplacando oito dos dez títulos mais vendidos.",
+          "italico": false
+        },
+        {
+          "texto": "Diferente da geração anterior, onde a Nintendo desenvolveu todos os maiores sucessos sozinha, o top 10 dos 16-bits mostra a força de estúdios parceiros (third-party e second-party), com a presença da Capcom e da Rare.",
+          "italico": false
+        }
+      ]
+    },
+    {
+      "slug": "geracao5",
+      "ordem": 3,
+      "titulo_pagina": "5ª Geração (32/64-bit: PS1, N64)",
+      "titulo_aba": "5ª Geração - GameHistory",
+      "rotulo_plataforma": "Console",
+      "rotulo_metrica": "Vendas",
+      "paragrafos": [
+        {
+          "texto": "A quinta geração de consoles marcou a transição definitiva da indústria para os gráficos em 3D e consolidou o CD-ROM como a mídia de armazenamento padrão (embora a Nintendo tenha continuado fiel aos cartuchos). Foi nesse período que a Sony entrou de vez no mercado com o PlayStation (PS1), dominando completamente as vendas de hardware.",
+          "italico": false
+        },
+        {
+          "texto": "Apesar de o PlayStation ter vendido quase o triplo de unidades do Nintendo 64 (N64), o top 10 de softwares mostra um cenário bem mais equilibrado, refletindo o forte apelo das franquias originais da Nintendo (com 4 jogos na lista) contra a diversidade do catálogo da Sony (com 6 jogos). O Sega Saturn, terceiro concorrente de peso da geração, não emplacou jogos nesta lista.",
+          "italico": false
+        },
+        {
+          "texto": "*Nota: A Polys Entertainment mudou de nome oficialmente para Polyphony Digital logo após o sucesso estrondoso do primeiro Gran Turismo.",
+          "italico": true
+        }
+      ]
+    },
+    {
+      "slug": "geracao6",
+      "ordem": 4,
+      "titulo_pagina": "6ª Geração (PS2, Xbox, GameCube)",
+      "titulo_aba": "6ª Geração - GameHistory",
+      "rotulo_plataforma": "Console",
+      "rotulo_metrica": "Vendas",
+      "paragrafos": [
+        {
+          "texto": "A sexta geração de consoles (era dos 128-bits) foi marcada pelo domínio esmagador do PlayStation 2, que viria a se tornar o console mais vendido de todos os tempos. Ao contrário da geração anterior, a força das desenvolvedoras third-party (terceirizadas) definiu o mercado, com a Rockstar Games liderando a revolução dos jogos de mundo aberto tridimensionais.",
+          "italico": false
+        },
+        {
+          "texto": "Embora a franquia Grand Theft Auto (GTA) tenha sido lançada posteriormente para o Xbox e PC, seu estrondoso sucesso de vendas ocorreu primariamente no PS2, onde as três versões foram lançadas inicialmente como exclusividades temporárias. O Dreamcast (Sega) teve um fim prematuro e seu jogo mais vendido (Sonic Adventure) alcançou 2,5 milhões de cópias, não conseguindo entrar no top 10 da geração.",
+          "italico": false
+        }
+      ]
+    },
+    {
+      "slug": "geracao7",
+      "ordem": 5,
+      "titulo_pagina": "7ª Geração (PS3, X360, Wii)",
+      "titulo_aba": "7ª Geração - GameHistory",
+      "rotulo_plataforma": "Console",
+      "rotulo_metrica": "Vendas",
+      "paragrafos": [
+        {
+          "texto": "A sétima geração revelou uma divisão impressionante no mercado. De um lado, a Nintendo conquistou um público gigantesco e sem precedentes com os controles de movimento do Wii, focando em experiências mais casuais e acessíveis. Do outro, Sony e Microsoft (PS3 e Xbox 360) travaram uma batalha acirrada impulsionada por jogos de tiro e ação de altíssimo orçamento, estabelecendo o multiplayer online como o novo padrão da indústria.",
+          "italico": false
+        },
+        {
+          "texto": "Essa dicotomia fica extremamente evidente nos números. Metade do top 10 é dominada por jogos da própria Nintendo (a maioria projetada para demonstrar o controle do Wii), enquanto o restante é quase inteiramente ocupado pelo fenômeno anual de Call of Duty e o colossal lançamento de GTA V no fim da geração.",
+          "italico": false
+        },
+        {
+          "texto": "*Nota: Embora GTA V tenha ultrapassado a marca de 225 milhões de cópias ao longo de múltiplas gerações, o número estimado nesta lista reflete estritamente as vendas conjuntas de PS3 e Xbox 360 durante a sétima geração.",
+          "italico": true
+        }
+      ]
+    },
+    {
+      "slug": "geracao8",
+      "ordem": 6,
+      "titulo_pagina": "8ª Geração (PS4, XB1, Wii U, Switch)",
+      "titulo_aba": "8ª Geração - GameHistory",
+      "rotulo_plataforma": "Plataformas",
+      "rotulo_metrica": "Vendas",
+      "paragrafos": [
+        {
+          "texto": "A oitava geração foi definida por uma virada histórica no mercado. Após o fracasso comercial do Wii U, a Nintendo se reinventou com o Switch, um console híbrido que pulverizou recordes e dominou a lista de softwares. Do outro lado, o PlayStation 4 (PS4) venceu com folga a concorrência direta contra o Xbox One, impulsionado por suas aclamadas produções cinematográficas exclusivas.",
+          "italico": false
+        },
+        {
+          "texto": "Os números desta geração são massivos e demonstram também o poder duradouro da Rockstar Games, que não apenas manteve GTA V no topo (relançado e impulsionado nesta geração), mas também entregou o colossal Red Dead Redemption 2.",
+          "italico": false
+        },
+        {
+          "texto": "*Nota: Assim como na sétima geração, GTA V possui vendas diluídas. O número estimado reflete o gigantesco volume vendido primariamente no PS4 e Xbox One.",
+          "italico": true
+        }
+      ]
+    },
+    {
+      "slug": "geracao9",
+      "ordem": 7,
+      "titulo_pagina": "9ª Geração (PS5, Series X|S)",
+      "titulo_aba": "9ª Geração - GameHistory",
+      "rotulo_plataforma": "Plataformas",
+      "rotulo_metrica": "Vendas",
+      "paragrafos": [
+        {
+          "texto": "A nona geração, que engloba o PlayStation 5 e os consoles Xbox Series X/S, trouxe uma mudança significativa na forma como o sucesso de um jogo é medido. Com a ascensão do Xbox Game Pass, a Microsoft parou de divulgar os números tradicionais de \"cópias vendidas\" para focar no \"número de jogadores\", tornando os dados de vendas diretas do Xbox quase impossíveis de se isolar.",
+          "italico": false
+        },
+        {
+          "texto": "Por conta disso, a lista de jogos mais vendidos desta geração é amplamente dominada pelos exclusivos do PS5 (cujos números a Sony divulga regularmente) e por fenômenos multiplataforma que quebram recordes.",
+          "italico": false
+        },
+        {
+          "texto": "Outro fator importante é que muitos desses jogos também tiveram versões lançadas para a geração anterior (PS4/Xbox One) ou PC, mas seus números globais de vendas durante o período ativo da nona geração os colocam no topo.",
+          "italico": false
+        },
+        {
+          "texto": "*Nota 1: Os números de Elden Ring e Hogwarts Legacy incluem cópias vendidas em todas as plataformas (incluindo PC e consoles da geração anterior), mas representam os maiores fenômenos comerciais lançados durante o ciclo da atual geração.",
+          "italico": true
+        },
+        {
+          "texto": "**Nota 2: Como a nona geração ainda está em andamento, os números apresentados refletem os dados divulgados até 2025 e estão sujeitos a atualizações constantes.",
+          "italico": true
+        }
+      ]
+    },
+    {
+      "slug": "portateis",
+      "ordem": 8,
+      "titulo_pagina": "Consoles Portáteis",
+      "titulo_aba": "Portáteis - GameHistory",
+      "rotulo_plataforma": "Console",
+      "rotulo_metrica": "Vendas",
+      "paragrafos": [
+        {
+          "texto": "O mercado de portáteis clássicos foi um território quase intocável da Nintendo, que reinou absoluta por décadas com o Game Boy, o Game Boy Advance e o Nintendo DS, superando concorrentes históricos como o Game Gear (Sega) e o PlayStation Portable (Sony).",
+          "italico": false
+        },
+        {
+          "texto": "Para efeito de comparação, o console portátil de maior sucesso fora da Nintendo foi o PlayStation Portable (PSP) da Sony, que vendeu cerca de 80 a 82 milhões de unidades no total. Seu jogo mais vendido foi Grand Theft Auto: Liberty City Stories, que alcançou cerca de 8 milhões de cópias, um número impressionante, mas que fica fora deste Top 10 global dominado pelos monstros da Nintendo.",
+          "italico": false
+        }
+      ]
+    },
+    {
+      "slug": "pc",
+      "ordem": 9,
+      "titulo_pagina": "Computadores (PC Master Race)",
+      "titulo_aba": "PC - GameHistory",
+      "rotulo_plataforma": "Plataforma",
+      "rotulo_metrica": "Vendas",
+      "paragrafos": [
+        {
+          "texto": "O ecossistema dos computadores (PC) possui uma dinâmica comercial única: por não sofrer com a barreira de retrocompatibilidade imposta pelas quebras de geração dos consoles, ele funciona como o mercado de cauda mais longa e contínua da indústria.",
+          "italico": false
+        },
+        {
+          "texto": "Enquanto a plataforma continua sendo o berço imbatível de fenômenos independentes, simuladores e comunidades de mods (como Minecraft, Terraria e Garry's Mod), ela também absorve fatias colossais de gigantes multiplataforma (como GTA V, Cyberpunk 2077 e The Witcher 3). Impulsionado pela longevidade das lojas digitais, comunidades ativas e pela constante busca dos jogadores por melhor desempenho gráfico e taxas de quadros, este é o panorama real dos campeões absolutos de vendas no PC.",
+          "italico": false
+        }
+      ]
+    },
+    {
+      "slug": "f2p",
+      "ordem": 10,
+      "titulo_pagina": "Fenômenos Free-to-Play (PC)",
+      "titulo_aba": "Free-to-Play - GameHistory",
+      "rotulo_plataforma": "Plataforma",
+      "rotulo_metrica": "Métrica",
+      "paragrafos": [
+        {
+          "texto": "Como os jogos gratuitos (Free-to-Play) não funcionam com o modelo tradicional de \"cópias vendidas\", a métrica de sucesso deles é medida pelo número de contas registradas, jogadores ativos mensais e picos de jogadores simultâneos.",
+          "italico": false
+        },
+        {
+          "texto": "No PC, o ecossistema Free-to-Play abriga alguns dos maiores fenômenos da história da indústria, com comunidades que se mantêm ativas por mais de uma década.",
+          "italico": false
+        },
+        {
+          "texto": "Esses títulos sobrevivem por meio de microtransações cosméticas (skins, passes de batalha, personagens) ou conveniências. O maior exemplo disso é o Counter-Strike, onde a venda de skins e caixas dentro do Steam movimenta uma economia virtual bilionária independente da Valve.",
+          "italico": false
+        }
+      ]
+    },
+    {
+      "slug": "mobile",
+      "ordem": 11,
+      "titulo_pagina": "Dispositivos Mobile (Smartphones e Tablets)",
+      "titulo_aba": "Mobile - GameHistory",
+      "rotulo_plataforma": "Plataforma",
+      "rotulo_metrica": "Downloads",
+      "paragrafos": [
+        {
+          "texto": "No mercado mobile, o conceito clássico de \"cópias vendidas\" praticamente não se aplica, pois a indústria é dominada de forma esmagadora pelo modelo Free-to-Play (jogos gratuitos). Portanto, o ranking dos maiores sucessos dos celulares e tablets é medido pelo volume total de downloads (instalações acumuladas ao longo dos anos).",
+          "italico": false
+        },
+        {
+          "texto": "Os números do ecossistema mobile são tão colossais que fazem as vendas recordes dos consoles parecerem modestas.",
+          "italico": false
+        },
+        {
+          "texto": "A grande diferença do mobile para o PC e os consoles não está apenas no volume absurdo de jogadores, mas na receita financeira contínua.",
+          "italico": false
+        },
+        {
+          "texto": "*Nota: Títulos clássicos como Fruit Ninja e fenômenos asiáticos como Mobile Legends: Bang Bang também orbitam a marca de 1 bilhão de instalações, disputando frequentemente as últimas posições deste ranking.",
+          "italico": true
+        }
+      ]
+    },
+    {
+      "slug": "todos-os-tempos",
+      "ordem": 12,
+      "titulo_pagina": "Os Mais Vendidos de Todos os Tempos",
+      "titulo_aba": "Mais Vendidos - GameHistory",
+      "rotulo_plataforma": "Plataformas",
+      "rotulo_metrica": "Vendas",
+      "paragrafos": [
+        {
+          "texto": "Quando removemos as barreiras de hardware e consolidamos todas as vendas entre consoles de mesa, portáteis, PC e dispositivos móveis, o escopo da indústria atinge proporções colossais. Os títulos que chegam ao topo desse panteão não são apenas sucessos comerciais; são fenômenos culturais absolutos que romperam a bolha dos videogames e definiram o entretenimento de gerações inteiras.",
+          "italico": false
+        },
+        {
+          "texto": "Indo desde os clássicos imortais que popularizaram o meio até os ecossistemas infinitos e mundos abertos da era moderna, este é o ranking definitivo dos 10 jogos premium mais vendidos de toda a história.",
+          "italico": false
+        }
+      ]
+    }
+  ],
+  "jogos": [
+    {
+      "categoria": "geracao2",
+      "ranking": 1,
+      "titulo": "Pac-Man",
+      "imagem": "pac-man.jpg",
+      "texto_alt": "Pac-Man",
+      "plataforma": null,
+      "metrica": "~7,7 milhões",
+      "lancamento": "1982",
+      "estudio": "Atari"
+    },
+    {
+      "categoria": "geracao2",
+      "ranking": 2,
+      "titulo": "Space Invaders",
+      "imagem": "space-invaders.jpg",
+      "texto_alt": "Space Invaders",
+      "plataforma": null,
+      "metrica": "~6,0 milhões",
+      "lancamento": "1980",
+      "estudio": "Atari"
+    },
+    {
+      "categoria": "geracao2",
+      "ranking": 3,
+      "titulo": "Donkey Kong",
+      "imagem": "donkey-kong.jpg",
+      "texto_alt": "Donkey Kong",
+      "plataforma": null,
+      "metrica": "~4,0 milhões",
+      "lancamento": "1982",
+      "estudio": "Coleco"
+    },
+    {
+      "categoria": "geracao2",
+      "ranking": 4,
+      "titulo": "Pitfall!",
+      "imagem": "pitfall.jpg",
+      "texto_alt": "Pitfall!",
+      "plataforma": null,
+      "metrica": "~4,0 milhões",
+      "lancamento": "1982",
+      "estudio": "Activision"
+    },
+    {
+      "categoria": "geracao2",
+      "ranking": 5,
+      "titulo": "Asteroids",
+      "imagem": "asteroids.jpg",
+      "texto_alt": "Asteroids",
+      "plataforma": null,
+      "metrica": "~3,8 milhões",
+      "lancamento": "1981",
+      "estudio": "Atari"
+    },
+    {
+      "categoria": "geracao2",
+      "ranking": 6,
+      "titulo": "Defender",
+      "imagem": "defender.jpg",
+      "texto_alt": "Defender",
+      "plataforma": null,
+      "metrica": "~3,0 milhões",
+      "lancamento": "1982",
+      "estudio": "Atari"
+    },
+    {
+      "categoria": "geracao2",
+      "ranking": 7,
+      "titulo": "E.T. the Extra-Terrestrial",
+      "imagem": "et.jpg",
+      "texto_alt": "E.T. the Extra-Terrestrial",
+      "plataforma": null,
+      "metrica": "~2,5 milhões",
+      "lancamento": "1982",
+      "estudio": "Atari"
+    },
+    {
+      "categoria": "geracao2",
+      "ranking": 8,
+      "titulo": "Missile Command",
+      "imagem": "missile-command.jpg",
+      "texto_alt": "Missile Command",
+      "plataforma": null,
+      "metrica": "~2,5 milhões",
+      "lancamento": "1981",
+      "estudio": "Atari"
+    },
+    {
+      "categoria": "geracao2",
+      "ranking": 9,
+      "titulo": "Demon Attack",
+      "imagem": "demon-attack.jpg",
+      "texto_alt": "Demon Attack",
+      "plataforma": null,
+      "metrica": "~2,0 milhões",
+      "lancamento": "1982",
+      "estudio": "Imagic"
+    },
+    {
+      "categoria": "geracao2",
+      "ranking": 10,
+      "titulo": "Yars' Revenge",
+      "imagem": "yars-revenge.jpg",
+      "texto_alt": "Yars' Revenge",
+      "plataforma": null,
+      "metrica": "~2,0 milhões",
+      "lancamento": "1982",
+      "estudio": "Atari"
+    },
+    {
+      "categoria": "geracao3",
+      "ranking": 1,
+      "titulo": "Super Mario Bros.",
+      "imagem": "smb.jpg",
+      "texto_alt": "Super Mario Bros.",
+      "plataforma": null,
+      "metrica": "40,24 milhões",
+      "lancamento": "1985",
+      "estudio": "Nintendo (R&D4)"
+    },
+    {
+      "categoria": "geracao3",
+      "ranking": 2,
+      "titulo": "Duck Hunt",
+      "imagem": "duck-hunt.jpg",
+      "texto_alt": "Duck Hunt",
+      "plataforma": null,
+      "metrica": "28,31 milhões",
+      "lancamento": "1984",
+      "estudio": "Nintendo (R&D1)"
+    },
+    {
+      "categoria": "geracao3",
+      "ranking": 3,
+      "titulo": "Super Mario Bros. 3",
+      "imagem": "smb3.jpg",
+      "texto_alt": "Super Mario Bros. 3",
+      "plataforma": null,
+      "metrica": "18,00 milhões",
+      "lancamento": "1988",
+      "estudio": "Nintendo (R&D4)"
+    },
+    {
+      "categoria": "geracao3",
+      "ranking": 4,
+      "titulo": "Tetris",
+      "imagem": "tetris-nes.jpg",
+      "texto_alt": "Tetris",
+      "plataforma": null,
+      "metrica": "8,00 milhões",
+      "lancamento": "1989",
+      "estudio": "Nintendo (R&D1)*"
+    },
+    {
+      "categoria": "geracao3",
+      "ranking": 5,
+      "titulo": "Super Mario Bros. 2",
+      "imagem": "smb2.jpg",
+      "texto_alt": "Super Mario Bros. 2",
+      "plataforma": null,
+      "metrica": "7,46 milhões",
+      "lancamento": "1988",
+      "estudio": "Nintendo (R&D4)"
+    },
+    {
+      "categoria": "geracao3",
+      "ranking": 6,
+      "titulo": "The Legend of Zelda",
+      "imagem": "zelda1.jpg",
+      "texto_alt": "The Legend of Zelda",
+      "plataforma": null,
+      "metrica": "6,51 milhões",
+      "lancamento": "1986",
+      "estudio": "Nintendo (R&D4)"
+    },
+    {
+      "categoria": "geracao3",
+      "ranking": 7,
+      "titulo": "Dr. Mario",
+      "imagem": "dr-mario.jpg",
+      "texto_alt": "Dr. Mario",
+      "plataforma": null,
+      "metrica": "4,85 milhões",
+      "lancamento": "1990",
+      "estudio": "Nintendo (R&D1)"
+    },
+    {
+      "categoria": "geracao3",
+      "ranking": 8,
+      "titulo": "Zelda II: The Adventure of Link",
+      "imagem": "zelda2.jpg",
+      "texto_alt": "Zelda II: The Adventure of Link",
+      "plataforma": null,
+      "metrica": "4,38 milhões",
+      "lancamento": "1987",
+      "estudio": "Nintendo (R&D4)"
+    },
+    {
+      "categoria": "geracao3",
+      "ranking": 9,
+      "titulo": "Excitebike",
+      "imagem": "excitebike.jpg",
+      "texto_alt": "Excitebike",
+      "plataforma": null,
+      "metrica": "4,16 milhões",
+      "lancamento": "1984",
+      "estudio": "Nintendo (R&D1)"
+    },
+    {
+      "categoria": "geracao3",
+      "ranking": 10,
+      "titulo": "Golf",
+      "imagem": "golf.jpg",
+      "texto_alt": "Golf",
+      "plataforma": null,
+      "metrica": "4,01 milhões",
+      "lancamento": "1984",
+      "estudio": "Nintendo (R&D1)"
+    },
+    {
+      "categoria": "geracao4",
+      "ranking": 1,
+      "titulo": "Super Mario World",
+      "imagem": "smw.jpg",
+      "texto_alt": "Super Mario World",
+      "plataforma": null,
+      "metrica": "20,61 milhões",
+      "lancamento": "1990",
+      "estudio": "Nintendo (EAD)"
+    },
+    {
+      "categoria": "geracao4",
+      "ranking": 2,
+      "titulo": "Sonic the Hedgehog",
+      "imagem": "sonic1.jpg",
+      "texto_alt": "Sonic the Hedgehog",
+      "plataforma": null,
+      "metrica": "15,00 milhões",
+      "lancamento": "1991",
+      "estudio": "Sonic Team (Sega)"
+    },
+    {
+      "categoria": "geracao4",
+      "ranking": 3,
+      "titulo": "Super Mario All-Stars",
+      "imagem": "sm-allstars.jpg",
+      "texto_alt": "Super Mario All-Stars",
+      "plataforma": null,
+      "metrica": "10,55 milhões",
+      "lancamento": "1993",
+      "estudio": "Nintendo (EAD)"
+    },
+    {
+      "categoria": "geracao4",
+      "ranking": 4,
+      "titulo": "Donkey Kong Country",
+      "imagem": "dkc1.jpg",
+      "texto_alt": "Donkey Kong Country",
+      "plataforma": null,
+      "metrica": "9,30 milhões",
+      "lancamento": "1994",
+      "estudio": "Rare"
+    },
+    {
+      "categoria": "geracao4",
+      "ranking": 5,
+      "titulo": "Super Mario Kart",
+      "imagem": "smk.jpg",
+      "texto_alt": "Super Mario Kart",
+      "plataforma": null,
+      "metrica": "8,76 milhões",
+      "lancamento": "1992",
+      "estudio": "Nintendo (EAD)"
+    },
+    {
+      "categoria": "geracao4",
+      "ranking": 6,
+      "titulo": "Street Fighter II",
+      "imagem": "sf2.jpg",
+      "texto_alt": "Street Fighter II",
+      "plataforma": null,
+      "metrica": "6,30 milhões",
+      "lancamento": "1992",
+      "estudio": "Capcom"
+    },
+    {
+      "categoria": "geracao4",
+      "ranking": 7,
+      "titulo": "Sonic the Hedgehog 2",
+      "imagem": "sonic2.jpg",
+      "texto_alt": "Sonic the Hedgehog 2",
+      "plataforma": null,
+      "metrica": "6,00 milhões",
+      "lancamento": "1992",
+      "estudio": "Sega Technical Institute"
+    },
+    {
+      "categoria": "geracao4",
+      "ranking": 8,
+      "titulo": "Donkey Kong Country 2",
+      "imagem": "dkc2.jpg",
+      "texto_alt": "Donkey Kong Country 2",
+      "plataforma": null,
+      "metrica": "5,15 milhões",
+      "lancamento": "1995",
+      "estudio": "Rare"
+    },
+    {
+      "categoria": "geracao4",
+      "ranking": 9,
+      "titulo": "The Legend of Zelda: A Link to the Past",
+      "imagem": "zelda-alttp.jpg",
+      "texto_alt": "The Legend of Zelda: A Link to the Past",
+      "plataforma": null,
+      "metrica": "4,61 milhões",
+      "lancamento": "1991",
+      "estudio": "Nintendo (EAD)"
+    },
+    {
+      "categoria": "geracao4",
+      "ranking": 10,
+      "titulo": "Yoshi's Island",
+      "imagem": "yoshis-island.jpg",
+      "texto_alt": "Yoshi's Island",
+      "plataforma": null,
+      "metrica": "4,12 milhões",
+      "lancamento": "1995",
+      "estudio": "Nintendo (EAD)"
+    },
+    {
+      "categoria": "geracao5",
+      "ranking": 1,
+      "titulo": "Super Mario 64",
+      "imagem": "sm64.jpg",
+      "texto_alt": "Super Mario 64",
+      "plataforma": "N64",
+      "metrica": "11,91 milhões",
+      "lancamento": "1996",
+      "estudio": "Nintendo (EAD)"
+    },
+    {
+      "categoria": "geracao5",
+      "ranking": 2,
+      "titulo": "Gran Turismo",
+      "imagem": "gt1.jpg",
+      "texto_alt": "Gran Turismo",
+      "plataforma": "PS1",
+      "metrica": "10,85 milhões",
+      "lancamento": "1997",
+      "estudio": "Polys Entertainment*"
+    },
+    {
+      "categoria": "geracao5",
+      "ranking": 3,
+      "titulo": "Final Fantasy VII",
+      "imagem": "ff7.jpg",
+      "texto_alt": "Final Fantasy VII",
+      "plataforma": "PS1",
+      "metrica": "~10,02 milhões",
+      "lancamento": "1997",
+      "estudio": "SquareSoft"
+    },
+    {
+      "categoria": "geracao5",
+      "ranking": 4,
+      "titulo": "Gran Turismo 2",
+      "imagem": "gt2.jpg",
+      "texto_alt": "Gran Turismo 2",
+      "plataforma": "PS1",
+      "metrica": "9,97 milhões",
+      "lancamento": "1999",
+      "estudio": "Polyphony Digital"
+    },
+    {
+      "categoria": "geracao5",
+      "ranking": 5,
+      "titulo": "Mario Kart 64",
+      "imagem": "mk64.jpg",
+      "texto_alt": "Mario Kart 64",
+      "plataforma": "N64",
+      "metrica": "9,87 milhões",
+      "lancamento": "1996",
+      "estudio": "Nintendo (EAD)"
+    },
+    {
+      "categoria": "geracao5",
+      "ranking": 6,
+      "titulo": "Final Fantasy VIII",
+      "imagem": "ff8.jpg",
+      "texto_alt": "Final Fantasy VIII",
+      "plataforma": "PS1",
+      "metrica": "8,60 milhões",
+      "lancamento": "1999",
+      "estudio": "SquareSoft"
+    },
+    {
+      "categoria": "geracao5",
+      "ranking": 7,
+      "titulo": "Tekken 3",
+      "imagem": "tekken3.jpg",
+      "texto_alt": "Tekken 3",
+      "plataforma": "PS1",
+      "metrica": "8,30 milhões",
+      "lancamento": "1997",
+      "estudio": "Namco"
+    },
+    {
+      "categoria": "geracao5",
+      "ranking": 8,
+      "titulo": "GoldenEye 007",
+      "imagem": "goldeneye.jpg",
+      "texto_alt": "GoldenEye 007",
+      "plataforma": "N64",
+      "metrica": "8,09 milhões",
+      "lancamento": "1997",
+      "estudio": "Rare"
+    },
+    {
+      "categoria": "geracao5",
+      "ranking": 9,
+      "titulo": "The Legend of Zelda: Ocarina of Time",
+      "imagem": "oot.jpg",
+      "texto_alt": "The Legend of Zelda: Ocarina of Time",
+      "plataforma": "N64",
+      "metrica": "7,60 milhões",
+      "lancamento": "1998",
+      "estudio": "Nintendo (EAD)"
+    },
+    {
+      "categoria": "geracao5",
+      "ranking": 10,
+      "titulo": "Crash Bandicoot 3: Warped",
+      "imagem": "crash3.jpg",
+      "texto_alt": "Crash Bandicoot 3: Warped",
+      "plataforma": "PS1",
+      "metrica": "7,13 milhões",
+      "lancamento": "1998",
+      "estudio": "Naughty Dog"
+    },
+    {
+      "categoria": "geracao6",
+      "ranking": 1,
+      "titulo": "Grand Theft Auto: San Andreas",
+      "imagem": "gta-sa.jpg",
+      "texto_alt": "Grand Theft Auto: San Andreas",
+      "plataforma": "PS2 / Xbox / PC",
+      "metrica": "~27,50 milhões",
+      "lancamento": "2004",
+      "estudio": "Rockstar North"
+    },
+    {
+      "categoria": "geracao6",
+      "ranking": 2,
+      "titulo": "Grand Theft Auto: Vice City",
+      "imagem": "gta-vc.jpg",
+      "texto_alt": "Grand Theft Auto: Vice City",
+      "plataforma": "PS2 / Xbox / PC",
+      "metrica": "~17,50 milhões",
+      "lancamento": "2002",
+      "estudio": "Rockstar North"
+    },
+    {
+      "categoria": "geracao6",
+      "ranking": 3,
+      "titulo": "Gran Turismo 3: A-Spec",
+      "imagem": "gt3.jpg",
+      "texto_alt": "Gran Turismo 3: A-Spec",
+      "plataforma": "PS2",
+      "metrica": "14,89 milhões",
+      "lancamento": "2001",
+      "estudio": "Polyphony Digital"
+    },
+    {
+      "categoria": "geracao6",
+      "ranking": 4,
+      "titulo": "Grand Theft Auto III",
+      "imagem": "gta3.jpg",
+      "texto_alt": "Grand Theft Auto III",
+      "plataforma": "PS2 / Xbox / PC",
+      "metrica": "~14,50 milhões",
+      "lancamento": "2001",
+      "estudio": "Rockstar North"
+    },
+    {
+      "categoria": "geracao6",
+      "ranking": 5,
+      "titulo": "Gran Turismo 4",
+      "imagem": "gt4.jpg",
+      "texto_alt": "Gran Turismo 4",
+      "plataforma": "PS2",
+      "metrica": "11,76 milhões",
+      "lancamento": "2004",
+      "estudio": "Polyphony Digital"
+    },
+    {
+      "categoria": "geracao6",
+      "ranking": 6,
+      "titulo": "Final Fantasy X",
+      "imagem": "ff10.jpg",
+      "texto_alt": "Final Fantasy X",
+      "plataforma": "PS2",
+      "metrica": "~8,50 milhões",
+      "lancamento": "2001",
+      "estudio": "SquareSoft"
+    },
+    {
+      "categoria": "geracao6",
+      "ranking": 7,
+      "titulo": "Halo 2",
+      "imagem": "halo2.jpg",
+      "texto_alt": "Halo 2",
+      "plataforma": "Xbox",
+      "metrica": "8,46 milhões",
+      "lancamento": "2004",
+      "estudio": "Bungie"
+    },
+    {
+      "categoria": "geracao6",
+      "ranking": 8,
+      "titulo": "Super Smash Bros. Melee",
+      "imagem": "ssbm.jpg",
+      "texto_alt": "Super Smash Bros. Melee",
+      "plataforma": "GameCube",
+      "metrica": "7,41 milhões",
+      "lancamento": "2001",
+      "estudio": "HAL Laboratory"
+    },
+    {
+      "categoria": "geracao6",
+      "ranking": 9,
+      "titulo": "Metal Gear Solid 2",
+      "imagem": "mgs2.jpg",
+      "texto_alt": "Metal Gear Solid 2: Sons of Liberty",
+      "plataforma": "PS2 / Xbox",
+      "metrica": "~7,03 milhões",
+      "lancamento": "2001",
+      "estudio": "Konami"
+    },
+    {
+      "categoria": "geracao6",
+      "ranking": 10,
+      "titulo": "Mario Kart: Double Dash!!",
+      "imagem": "mkdd.jpg",
+      "texto_alt": "Mario Kart: Double Dash!!",
+      "plataforma": "GameCube",
+      "metrica": "6,96 milhões",
+      "lancamento": "2003",
+      "estudio": "Nintendo (EAD)"
+    },
+    {
+      "categoria": "geracao7",
+      "ranking": 1,
+      "titulo": "Wii Sports",
+      "imagem": "wii-sports.jpg",
+      "texto_alt": "Wii Sports",
+      "plataforma": "Wii",
+      "metrica": "82,90 milhões",
+      "lancamento": "2006",
+      "estudio": "Nintendo (EAD)"
+    },
+    {
+      "categoria": "geracao7",
+      "ranking": 2,
+      "titulo": "Grand Theft Auto V",
+      "imagem": "gta5.jpg",
+      "texto_alt": "Grand Theft Auto V",
+      "plataforma": "PS3 / Xbox 360",
+      "metrica": "~37,50 milhões*",
+      "lancamento": "2013",
+      "estudio": "Rockstar North"
+    },
+    {
+      "categoria": "geracao7",
+      "ranking": 3,
+      "titulo": "Mario Kart Wii",
+      "imagem": "mario-kart-wii.jpg",
+      "texto_alt": "Mario Kart Wii",
+      "plataforma": "Wii",
+      "metrica": "37,38 milhões",
+      "lancamento": "2008",
+      "estudio": "Nintendo (EAD)"
+    },
+    {
+      "categoria": "geracao7",
+      "ranking": 4,
+      "titulo": "Wii Sports Resort",
+      "imagem": "wii-sports-resort.jpg",
+      "texto_alt": "Wii Sports Resort",
+      "plataforma": "Wii",
+      "metrica": "33,14 milhões",
+      "lancamento": "2009",
+      "estudio": "Nintendo (EAD)"
+    },
+    {
+      "categoria": "geracao7",
+      "ranking": 5,
+      "titulo": "Call of Duty: Modern Warfare 3",
+      "imagem": "mw3.jpg",
+      "texto_alt": "Call of Duty: Modern Warfare 3",
+      "plataforma": "PS3 / Xbox 360 / Wii",
+      "metrica": "~30,71 milhões",
+      "lancamento": "2011",
+      "estudio": "Infinity Ward / Sledgehammer"
+    },
+    {
+      "categoria": "geracao7",
+      "ranking": 6,
+      "titulo": "Call of Duty: Black Ops",
+      "imagem": "black-ops.jpg",
+      "texto_alt": "Call of Duty: Black Ops",
+      "plataforma": "PS3 / Xbox 360 / Wii",
+      "metrica": "~30,40 milhões",
+      "lancamento": "2010",
+      "estudio": "Treyarch"
+    },
+    {
+      "categoria": "geracao7",
+      "ranking": 7,
+      "titulo": "New Super Mario Bros. Wii",
+      "imagem": "nsmb-wii.jpg",
+      "texto_alt": "New Super Mario Bros. Wii",
+      "plataforma": "Wii",
+      "metrica": "30,32 milhões",
+      "lancamento": "2009",
+      "estudio": "Nintendo (EAD)"
+    },
+    {
+      "categoria": "geracao7",
+      "ranking": 8,
+      "titulo": "Call of Duty: Black Ops II",
+      "imagem": "black-ops-2.jpg",
+      "texto_alt": "Call of Duty: Black Ops II",
+      "plataforma": "PS3 / Xbox 360 / Wii",
+      "metrica": "~29,59 milhões",
+      "lancamento": "2012",
+      "estudio": "Treyarch"
+    },
+    {
+      "categoria": "geracao7",
+      "ranking": 9,
+      "titulo": "Wii Play",
+      "imagem": "wii-play.jpg",
+      "texto_alt": "Wii Play",
+      "plataforma": "Wii",
+      "metrica": "28,02 milhões",
+      "lancamento": "2006",
+      "estudio": "Nintendo (EAD)"
+    },
+    {
+      "categoria": "geracao7",
+      "ranking": 10,
+      "titulo": "Call of Duty: Modern Warfare 2",
+      "imagem": "mw2.jpg",
+      "texto_alt": "Call of Duty: Modern Warfare 2",
+      "plataforma": "PS3 / Xbox 360",
+      "metrica": "~25,02 milhões",
+      "lancamento": "2009",
+      "estudio": "Infinity Ward"
+    },
+    {
+      "categoria": "geracao8",
+      "ranking": 1,
+      "titulo": "Mario Kart 8 / Deluxe",
+      "imagem": "mk8.jpg",
+      "texto_alt": "Mario Kart 8 / Deluxe",
+      "plataforma": "Wii U / Switch",
+      "metrica": "~71,36 milhões",
+      "lancamento": "2014 / 2017",
+      "estudio": "Nintendo (EAD/EPD)"
+    },
+    {
+      "categoria": "geracao8",
+      "ranking": 2,
+      "titulo": "Grand Theft Auto V",
+      "imagem": "gta5.jpg",
+      "texto_alt": "Grand Theft Auto V",
+      "plataforma": "PS4 / Xbox One",
+      "metrica": "~65,00 milhões*",
+      "lancamento": "2014",
+      "estudio": "Rockstar North"
+    },
+    {
+      "categoria": "geracao8",
+      "ranking": 3,
+      "titulo": "Red Dead Redemption 2",
+      "imagem": "rdr2.jpg",
+      "texto_alt": "Red Dead Redemption 2",
+      "plataforma": "PS4 / Xbox One",
+      "metrica": "~61,00 milhões",
+      "lancamento": "2018",
+      "estudio": "Rockstar Studios"
+    },
+    {
+      "categoria": "geracao8",
+      "ranking": 4,
+      "titulo": "Animal Crossing: New Horizons",
+      "imagem": "acnh.jpg",
+      "texto_alt": "Animal Crossing: New Horizons",
+      "plataforma": "Switch",
+      "metrica": "45,85 milhões",
+      "lancamento": "2020",
+      "estudio": "Nintendo (EPD)"
+    },
+    {
+      "categoria": "geracao8",
+      "ranking": 5,
+      "titulo": "Super Smash Bros. Ultimate",
+      "imagem": "ssbu.jpg",
+      "texto_alt": "Super Smash Bros. Ultimate",
+      "plataforma": "Switch",
+      "metrica": "34,66 milhões",
+      "lancamento": "2018",
+      "estudio": "Bandai Namco / Sora Ltd."
+    },
+    {
+      "categoria": "geracao8",
+      "ranking": 6,
+      "titulo": "The Legend of Zelda: Breath of the Wild",
+      "imagem": "botw.jpg",
+      "texto_alt": "The Legend of Zelda: Breath of the Wild",
+      "plataforma": "Wii U / Switch",
+      "metrica": "33,55 milhões",
+      "lancamento": "2017",
+      "estudio": "Nintendo (EPD)"
+    },
+    {
+      "categoria": "geracao8",
+      "ranking": 7,
+      "titulo": "The Witcher 3: Wild Hunt",
+      "imagem": "witcher3.jpg",
+      "texto_alt": "The Witcher 3: Wild Hunt",
+      "plataforma": "PS4 / Xbox One / Switch",
+      "metrica": "~29,00 milhões",
+      "lancamento": "2015",
+      "estudio": "CD Projekt Red"
+    },
+    {
+      "categoria": "geracao8",
+      "ranking": 8,
+      "titulo": "Super Mario Odyssey",
+      "imagem": "smo.jpg",
+      "texto_alt": "Super Mario Odyssey",
+      "plataforma": "Switch",
+      "metrica": "28,21 milhões",
+      "lancamento": "2017",
+      "estudio": "Nintendo (EPD)"
+    },
+    {
+      "categoria": "geracao8",
+      "ranking": 9,
+      "titulo": "Pokémon Sword and Shield",
+      "imagem": "pokemon-swsh.jpg",
+      "texto_alt": "Pokémon Sword and Shield",
+      "plataforma": "Switch",
+      "metrica": "26,27 milhões",
+      "lancamento": "2019",
+      "estudio": "Game Freak"
+    },
+    {
+      "categoria": "geracao8",
+      "ranking": 10,
+      "titulo": "God of War",
+      "imagem": "gow.jpg",
+      "texto_alt": "God of War",
+      "plataforma": "PS4",
+      "metrica": "23,00 milhões",
+      "lancamento": "2018",
+      "estudio": "Santa Monica Studio"
+    },
+    {
+      "categoria": "geracao9",
+      "ranking": 1,
+      "titulo": "Black Myth: Wukong",
+      "imagem": "wukong.jpg",
+      "texto_alt": "Black Myth: Wukong",
+      "plataforma": "PS5 / Xbox Series / PC",
+      "metrica": "25+ milhões",
+      "lancamento": "2024",
+      "estudio": "Game Science"
+    },
+    {
+      "categoria": "geracao9",
+      "ranking": 2,
+      "titulo": "Elden Ring",
+      "imagem": "elden-ring.jpg",
+      "texto_alt": "Elden Ring",
+      "plataforma": "PS5 / Xbox Series / PS4 / Xbox One / PC",
+      "metrica": "25+ milhões*",
+      "lancamento": "2022",
+      "estudio": "FromSoftware"
+    },
+    {
+      "categoria": "geracao9",
+      "ranking": 3,
+      "titulo": "Hogwarts Legacy",
+      "imagem": "hogwarts-legacy.jpg",
+      "texto_alt": "Hogwarts Legacy",
+      "plataforma": "PS5 / Xbox Series / PS4 / Xbox One / Switch / PC",
+      "metrica": "24+ milhões*",
+      "lancamento": "2023",
+      "estudio": "Avalanche Software"
+    },
+    {
+      "categoria": "geracao9",
+      "ranking": 4,
+      "titulo": "Marvel's Spider-Man 2",
+      "imagem": "spider-man-2.jpg",
+      "texto_alt": "Marvel's Spider-Man 2",
+      "plataforma": "PS5",
+      "metrica": "17+ milhões",
+      "lancamento": "2023",
+      "estudio": "Insomniac Games"
+    },
+    {
+      "categoria": "geracao9",
+      "ranking": 5,
+      "titulo": "Baldur's Gate 3",
+      "imagem": "bg3.jpg",
+      "texto_alt": "Baldur's Gate 3",
+      "plataforma": "PS5 / Xbox Series / PC",
+      "metrica": "~15+ milhões",
+      "lancamento": "2023",
+      "estudio": "Larian Studios"
+    },
+    {
+      "categoria": "geracao9",
+      "ranking": 6,
+      "titulo": "God of War: Ragnarök",
+      "imagem": "gow-ragnarok.jpg",
+      "texto_alt": "God of War: Ragnarök",
+      "plataforma": "PS5 / PS4 / PC",
+      "metrica": "15+ milhões",
+      "lancamento": "2022",
+      "estudio": "Santa Monica Studio"
+    },
+    {
+      "categoria": "geracao9",
+      "ranking": 7,
+      "titulo": "Helldivers 2",
+      "imagem": "helldivers2.jpg",
+      "texto_alt": "Helldivers 2",
+      "plataforma": "PS5 / PC",
+      "metrica": "12+ milhões",
+      "lancamento": "2024",
+      "estudio": "Arrowhead Game Studios"
+    },
+    {
+      "categoria": "geracao9",
+      "ranking": 8,
+      "titulo": "Gran Turismo 7",
+      "imagem": "gt7.jpg",
+      "texto_alt": "Gran Turismo 7",
+      "plataforma": "PS5 / PS4",
+      "metrica": "8,9 milhões",
+      "lancamento": "2022",
+      "estudio": "Polyphony Digital"
+    },
+    {
+      "categoria": "geracao9",
+      "ranking": 9,
+      "titulo": "Horizon Forbidden West",
+      "imagem": "horizon-fw.jpg",
+      "texto_alt": "Horizon Forbidden West",
+      "plataforma": "PS5 / PS4 / PC",
+      "metrica": "8,4 milhões",
+      "lancamento": "2022",
+      "estudio": "Guerrilla Games"
+    },
+    {
+      "categoria": "geracao9",
+      "ranking": 10,
+      "titulo": "Resident Evil 4 (Remake)",
+      "imagem": "re4-remake.jpg",
+      "texto_alt": "Resident Evil 4",
+      "plataforma": "PS5 / Xbox Series / PS4 / PC",
+      "metrica": "7+ milhões",
+      "lancamento": "2023",
+      "estudio": "Capcom"
+    },
+    {
+      "categoria": "portateis",
+      "ranking": 1,
+      "titulo": "Tetris",
+      "imagem": "tetris-gb.jpg",
+      "texto_alt": "Tetris",
+      "plataforma": "Game Boy",
+      "metrica": "35,00 milhões",
+      "lancamento": "1989",
+      "estudio": "Nintendo R&D1"
+    },
+    {
+      "categoria": "portateis",
+      "ranking": 2,
+      "titulo": "Pokémon Red / Blue",
+      "imagem": "pokemon-rb.jpg",
+      "texto_alt": "Pokémon Red / Blue",
+      "plataforma": "Game Boy",
+      "metrica": "31,30 milhões",
+      "lancamento": "1996",
+      "estudio": "Game Freak"
+    },
+    {
+      "categoria": "portateis",
+      "ranking": 3,
+      "titulo": "New Super Mario Bros.",
+      "imagem": "nsmb-ds.jpg",
+      "texto_alt": "New Super Mario Bros.",
+      "plataforma": "Nintendo DS",
+      "metrica": "30,80 milhões",
+      "lancamento": "2006",
+      "estudio": "Nintendo EAD"
+    },
+    {
+      "categoria": "portateis",
+      "ranking": 4,
+      "titulo": "Nintendogs",
+      "imagem": "nintendogs.jpg",
+      "texto_alt": "Nintendogs",
+      "plataforma": "Nintendo DS",
+      "metrica": "23,96 milhões",
+      "lancamento": "2005",
+      "estudio": "Nintendo EAD"
+    },
+    {
+      "categoria": "portateis",
+      "ranking": 5,
+      "titulo": "Pokémon Gold / Silver",
+      "imagem": "pokemon-gs.jpg",
+      "texto_alt": "Pokémon Gold / Silver",
+      "plataforma": "Game Boy / GBC",
+      "metrica": "23,70 milhões",
+      "lancamento": "1999",
+      "estudio": "Game Freak"
+    },
+    {
+      "categoria": "portateis",
+      "ranking": 6,
+      "titulo": "Mario Kart DS",
+      "imagem": "mk-ds.jpg",
+      "texto_alt": "Mario Kart DS",
+      "plataforma": "Nintendo DS",
+      "metrica": "23,60 milhões",
+      "lancamento": "2005",
+      "estudio": "Nintendo EAD"
+    },
+    {
+      "categoria": "portateis",
+      "ranking": 7,
+      "titulo": "Brain Age",
+      "imagem": "brain-age.jpg",
+      "texto_alt": "Brain Age",
+      "plataforma": "Nintendo DS",
+      "metrica": "19,01 milhões",
+      "lancamento": "2005",
+      "estudio": "Nintendo SPD"
+    },
+    {
+      "categoria": "portateis",
+      "ranking": 8,
+      "titulo": "Super Mario Land",
+      "imagem": "sm-land.jpg",
+      "texto_alt": "Super Mario Land",
+      "plataforma": "Game Boy",
+      "metrica": "18,14 milhões",
+      "lancamento": "1989",
+      "estudio": "Nintendo R&D1"
+    },
+    {
+      "categoria": "portateis",
+      "ranking": 9,
+      "titulo": "Pokémon Diamond / Pearl",
+      "imagem": "pokemon-dp.jpg",
+      "texto_alt": "Pokémon Diamond / Pearl",
+      "plataforma": "Nintendo DS",
+      "metrica": "17,67 milhões",
+      "lancamento": "2006",
+      "estudio": "Game Freak"
+    },
+    {
+      "categoria": "portateis",
+      "ranking": 10,
+      "titulo": "Pokémon Ruby / Sapphire",
+      "imagem": "pokemon-rs.jpg",
+      "texto_alt": "Pokémon Ruby / Sapphire",
+      "plataforma": "Game Boy Advance",
+      "metrica": "16,22 milhões",
+      "lancamento": "2002",
+      "estudio": "Game Freak"
+    },
+    {
+      "categoria": "pc",
+      "ranking": 1,
+      "titulo": "Minecraft",
+      "imagem": "minecraft.jpg",
+      "texto_alt": "Minecraft",
+      "plataforma": "PC (Java + Bedrock)",
+      "metrica": "~70 a 80+ milhões",
+      "lancamento": "2011",
+      "estudio": "Mojang Studios"
+    },
+    {
+      "categoria": "pc",
+      "ranking": 2,
+      "titulo": "Grand Theft Auto V",
+      "imagem": "gta5.jpg",
+      "texto_alt": "Grand Theft Auto V",
+      "plataforma": "PC",
+      "metrica": "~50 a 60+ milhões",
+      "lancamento": "2015 (PC)",
+      "estudio": "Rockstar North"
+    },
+    {
+      "categoria": "pc",
+      "ranking": 3,
+      "titulo": "PUBG: Battlegrounds",
+      "imagem": "pubg.jpg",
+      "texto_alt": "PUBG: Battlegrounds",
+      "plataforma": "PC",
+      "metrica": "~40 a 50 milhões (fase paga)",
+      "lancamento": "2017",
+      "estudio": "PUBG Studios"
+    },
+    {
+      "categoria": "pc",
+      "ranking": 4,
+      "titulo": "Terraria",
+      "imagem": "terraria.jpg",
+      "texto_alt": "Terraria",
+      "plataforma": "PC",
+      "metrica": "~35+ milhões",
+      "lancamento": "2011",
+      "estudio": "Re-Logic"
+    },
+    {
+      "categoria": "pc",
+      "ranking": 5,
+      "titulo": "Garry's Mod",
+      "imagem": "gmod.jpg",
+      "texto_alt": "Garry's Mod",
+      "plataforma": "PC",
+      "metrica": "~25,4 milhões",
+      "lancamento": "2006",
+      "estudio": "Facepunch Studios"
+    },
+    {
+      "categoria": "pc",
+      "ranking": 6,
+      "titulo": "Euro Truck Simulator 2",
+      "imagem": "ets2.jpg",
+      "texto_alt": "Euro Truck Simulator 2",
+      "plataforma": "PC",
+      "metrica": "~22 milhões",
+      "lancamento": "2012",
+      "estudio": "SCS Software"
+    },
+    {
+      "categoria": "pc",
+      "ranking": 7,
+      "titulo": "Phasmophobia",
+      "imagem": "phasmophobia.jpg",
+      "texto_alt": "Phasmophobia",
+      "plataforma": "PC",
+      "metrica": "~21 milhões",
+      "lancamento": "2020",
+      "estudio": "Kinetic Games"
+    },
+    {
+      "categoria": "pc",
+      "ranking": 8,
+      "titulo": "Stardew Valley",
+      "imagem": "stardew.jpg",
+      "texto_alt": "Stardew Valley",
+      "plataforma": "PC",
+      "metrica": "~15 a 20+ milhões",
+      "lancamento": "2016",
+      "estudio": "ConcernedApe"
+    },
+    {
+      "categoria": "pc",
+      "ranking": 9,
+      "titulo": "Cyberpunk 2077",
+      "imagem": "cyberpunk.jpg",
+      "texto_alt": "Cyberpunk 2077",
+      "plataforma": "PC",
+      "metrica": "~15 a 18+ milhões",
+      "lancamento": "2020",
+      "estudio": "CD Projekt Red"
+    },
+    {
+      "categoria": "pc",
+      "ranking": 10,
+      "titulo": "The Witcher 3: Wild Hunt",
+      "imagem": "witcher3.jpg",
+      "texto_alt": "The Witcher 3: Wild Hunt",
+      "plataforma": "PC",
+      "metrica": "~15 a 18 milhões",
+      "lancamento": "2015",
+      "estudio": "CD Projekt Red"
+    },
+    {
+      "categoria": "f2p",
+      "ranking": 1,
+      "titulo": "League of Legends",
+      "imagem": "lol.jpg",
+      "texto_alt": "League of Legends",
+      "plataforma": "PC",
+      "metrica": "Mais de 100 milhões de ativos mensais globalmente ao longo da história.",
+      "lancamento": "2009",
+      "estudio": "Riot Games"
+    },
+    {
+      "categoria": "f2p",
+      "ranking": 2,
+      "titulo": "Counter-Strike 2",
+      "imagem": "cs2.jpg",
+      "texto_alt": "Counter-Strike 2 (CS:GO)",
+      "plataforma": "PC",
+      "metrica": "Recordes de mais de 1,8 milhão de jogadores simultâneos no Steam.",
+      "lancamento": "2012 / 2023",
+      "estudio": "Valve"
+    },
+    {
+      "categoria": "f2p",
+      "ranking": 3,
+      "titulo": "Fortnite",
+      "imagem": "fortnite.jpg",
+      "texto_alt": "Fortnite",
+      "plataforma": "PC / Múltiplas",
+      "metrica": "Centenas de milhões de contas registradas (fenômeno cross-play).",
+      "lancamento": "2017",
+      "estudio": "Epic Games"
+    },
+    {
+      "categoria": "f2p",
+      "ranking": 4,
+      "titulo": "Roblox",
+      "imagem": "roblox.jpg",
+      "texto_alt": "Roblox",
+      "plataforma": "PC / Múltiplas",
+      "metrica": "Dezenas de milhões de usuários ativos diários.",
+      "lancamento": "2006",
+      "estudio": "Roblox Corporation"
+    },
+    {
+      "categoria": "f2p",
+      "ranking": 5,
+      "titulo": "Valorant",
+      "imagem": "valorant.jpg",
+      "texto_alt": "Valorant",
+      "plataforma": "PC",
+      "metrica": "Milhões de jogadores ativos diários, gigante nos eSports.",
+      "lancamento": "2020",
+      "estudio": "Riot Games"
+    },
+    {
+      "categoria": "f2p",
+      "ranking": 6,
+      "titulo": "Dota 2",
+      "imagem": "dota2.jpg",
+      "texto_alt": "Dota 2",
+      "plataforma": "PC",
+      "metrica": "Picos de mais de 1 milhão de simultâneos e maiores premiações.",
+      "lancamento": "2013",
+      "estudio": "Valve"
+    },
+    {
+      "categoria": "f2p",
+      "ranking": 7,
+      "titulo": "Warframe",
+      "imagem": "warframe.jpg",
+      "texto_alt": "Warframe",
+      "plataforma": "PC / Múltiplas",
+      "metrica": "Mais de 70 milhões de contas registradas.",
+      "lancamento": "2013",
+      "estudio": "Digital Extremes"
+    },
+    {
+      "categoria": "f2p",
+      "ranking": 8,
+      "titulo": "Apex Legends",
+      "imagem": "apex.jpg",
+      "texto_alt": "Apex Legends",
+      "plataforma": "PC / Múltiplas",
+      "metrica": "Dezenas de milhões de jogadores engajados.",
+      "lancamento": "2019",
+      "estudio": "Respawn Entertainment"
+    },
+    {
+      "categoria": "f2p",
+      "ranking": 9,
+      "titulo": "Path of Exile",
+      "imagem": "poe.jpg",
+      "texto_alt": "Path of Exile",
+      "plataforma": "PC",
+      "metrica": "Um dos maiores RPGs de ação gratuitos com base massiva.",
+      "lancamento": "2013",
+      "estudio": "Grinding Gear Games"
+    },
+    {
+      "categoria": "f2p",
+      "ranking": 10,
+      "titulo": "Genshin Impact",
+      "imagem": "genshin.jpg",
+      "texto_alt": "Genshin Impact",
+      "plataforma": "PC / Múltiplas",
+      "metrica": "Dezenas de milhões de jogadores ativos mensais.",
+      "lancamento": "2020",
+      "estudio": "HoYoverse"
+    },
+    {
+      "categoria": "mobile",
+      "ranking": 1,
+      "titulo": "Subway Surfers",
+      "imagem": "subway-surfers.jpg",
+      "texto_alt": "Subway Surfers",
+      "plataforma": "Mobile",
+      "metrica": "~4 bilhões",
+      "lancamento": "2012",
+      "estudio": "Sybo Games / Kiloo"
+    },
+    {
+      "categoria": "mobile",
+      "ranking": 2,
+      "titulo": "Candy Crush Saga",
+      "imagem": "candy-crush.jpg",
+      "texto_alt": "Candy Crush Saga",
+      "plataforma": "Mobile",
+      "metrica": "~3,4 bilhões",
+      "lancamento": "2012",
+      "estudio": "King"
+    },
+    {
+      "categoria": "mobile",
+      "ranking": 3,
+      "titulo": "Garena Free Fire",
+      "imagem": "free-fire.jpg",
+      "texto_alt": "Garena Free Fire",
+      "plataforma": "Mobile",
+      "metrica": "~1,5 bilhão",
+      "lancamento": "2017",
+      "estudio": "Garena"
+    },
+    {
+      "categoria": "mobile",
+      "ranking": 4,
+      "titulo": "PUBG Mobile",
+      "imagem": "pubg-mobile.jpg",
+      "texto_alt": "PUBG Mobile",
+      "plataforma": "Mobile",
+      "metrica": "~1,3 bilhão",
+      "lancamento": "2018",
+      "estudio": "Tencent / Krafton"
+    },
+    {
+      "categoria": "mobile",
+      "ranking": 5,
+      "titulo": "Roblox",
+      "imagem": "roblox.jpg",
+      "texto_alt": "Roblox",
+      "plataforma": "Mobile",
+      "metrica": "~1+ bilhão",
+      "lancamento": "2012",
+      "estudio": "Roblox Corporation"
+    },
+    {
+      "categoria": "mobile",
+      "ranking": 6,
+      "titulo": "Pokémon GO",
+      "imagem": "pokemon-go.jpg",
+      "texto_alt": "Pokémon GO",
+      "plataforma": "Mobile",
+      "metrica": "~1+ bilhão",
+      "lancamento": "2016",
+      "estudio": "Niantic"
+    },
+    {
+      "categoria": "mobile",
+      "ranking": 7,
+      "titulo": "Temple Run 2",
+      "imagem": "temple-run-2.jpg",
+      "texto_alt": "Temple Run 2",
+      "plataforma": "Mobile",
+      "metrica": "~1+ bilhão",
+      "lancamento": "2013",
+      "estudio": "Imangi Studios"
+    },
+    {
+      "categoria": "mobile",
+      "ranking": 8,
+      "titulo": "My Talking Tom",
+      "imagem": "talking-tom.jpg",
+      "texto_alt": "My Talking Tom",
+      "plataforma": "Mobile",
+      "metrica": "~1+ bilhão",
+      "lancamento": "2013",
+      "estudio": "Outfit7"
+    },
+    {
+      "categoria": "mobile",
+      "ranking": 9,
+      "titulo": "Minion Rush",
+      "imagem": "minion-rush.jpg",
+      "texto_alt": "Minion Rush",
+      "plataforma": "Mobile",
+      "metrica": "~1+ bilhão",
+      "lancamento": "2013",
+      "estudio": "Gameloft"
+    },
+    {
+      "categoria": "mobile",
+      "ranking": 10,
+      "titulo": "Clash of Clans",
+      "imagem": "clash-of-clans.jpg",
+      "texto_alt": "Clash of Clans",
+      "plataforma": "Mobile",
+      "metrica": "~1+ bilhão",
+      "lancamento": "2012",
+      "estudio": "Supercell"
+    },
+    {
+      "categoria": "todos-os-tempos",
+      "ranking": 1,
+      "titulo": "Minecraft",
+      "imagem": "minecraft.jpg",
+      "texto_alt": "Minecraft",
+      "plataforma": "PC / PS3 / PS4 / Xbox 360 / Xbox One / Switch / Mobile",
+      "metrica": "~300 milhões",
+      "lancamento": "2011",
+      "estudio": "Mojang Studios"
+    },
+    {
+      "categoria": "todos-os-tempos",
+      "ranking": 2,
+      "titulo": "Grand Theft Auto V",
+      "imagem": "gta5.jpg",
+      "texto_alt": "Grand Theft Auto V",
+      "plataforma": "PS3 / Xbox 360 / PS4 / Xbox One / PS5 / Xbox Series / PC",
+      "metrica": "~200 milhões",
+      "lancamento": "2013",
+      "estudio": "Rockstar North"
+    },
+    {
+      "categoria": "todos-os-tempos",
+      "ranking": 3,
+      "titulo": "Tetris (EA)",
+      "imagem": "tetris-ea.jpg",
+      "texto_alt": "Tetris (EA / Mobile)",
+      "plataforma": "Mobile (iOS / Android / Outros)",
+      "metrica": "100 milhões",
+      "lancamento": "2006",
+      "estudio": "EA Mobile"
+    },
+    {
+      "categoria": "todos-os-tempos",
+      "ranking": 4,
+      "titulo": "Wii Sports",
+      "imagem": "wii-sports.jpg",
+      "texto_alt": "Wii Sports",
+      "plataforma": "Wii",
+      "metrica": "82,90 milhões",
+      "lancamento": "2006",
+      "estudio": "Nintendo EAD"
+    },
+    {
+      "categoria": "todos-os-tempos",
+      "ranking": 5,
+      "titulo": "PUBG: Battlegrounds",
+      "imagem": "pubg.jpg",
+      "texto_alt": "PUBG: Battlegrounds",
+      "plataforma": "PC / PS4 / Xbox One / Mobile",
+      "metrica": "75 milhões",
+      "lancamento": "2017",
+      "estudio": "PUBG Studios"
+    },
+    {
+      "categoria": "todos-os-tempos",
+      "ranking": 6,
+      "titulo": "Mario Kart 8 / Deluxe",
+      "imagem": "mk8.jpg",
+      "texto_alt": "Mario Kart 8 / Deluxe",
+      "plataforma": "Wii U / Switch",
+      "metrica": "~73 milhões",
+      "lancamento": "2014",
+      "estudio": "Nintendo EAD / EPD"
+    },
+    {
+      "categoria": "todos-os-tempos",
+      "ranking": 7,
+      "titulo": "Red Dead Redemption 2",
+      "imagem": "rdr2.jpg",
+      "texto_alt": "Red Dead Redemption 2",
+      "plataforma": "PS4 / Xbox One / PC",
+      "metrica": "~64 milhões",
+      "lancamento": "2018",
+      "estudio": "Rockstar Studios"
+    },
+    {
+      "categoria": "todos-os-tempos",
+      "ranking": 8,
+      "titulo": "Terraria",
+      "imagem": "terraria.jpg",
+      "texto_alt": "Terraria",
+      "plataforma": "PC / PS3 / PS4 / Xbox 360 / Xbox One / Switch / Mobile",
+      "metrica": "~58,7 milhões",
+      "lancamento": "2011",
+      "estudio": "Re-Logic"
+    },
+    {
+      "categoria": "todos-os-tempos",
+      "ranking": 9,
+      "titulo": "Super Mario Bros.",
+      "imagem": "smb.jpg",
+      "texto_alt": "Super Mario Bros.",
+      "plataforma": "NES / GBA / Virtual Console",
+      "metrica": "58 milhões",
+      "lancamento": "1985",
+      "estudio": "Nintendo R&D4"
+    },
+    {
+      "categoria": "todos-os-tempos",
+      "ranking": 10,
+      "titulo": "The Witcher 3: Wild Hunt",
+      "imagem": "witcher3.jpg",
+      "texto_alt": "The Witcher 3: Wild Hunt",
+      "plataforma": "PS4 / Xbox One / PC / Switch / PS5 / Xbox Series",
+      "metrica": "50+ milhões",
+      "lancamento": "2015",
+      "estudio": "CD Projekt Red"
+    }
+  ]
+}
