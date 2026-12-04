@@ -1,51 +1,119 @@
-# 🎮 GameHistory
+# GameHistory
 
-**GameHistory** é uma enciclopédia web interativa de múltiplas páginas dedicada a documentar a evolução da indústria dos videogames através dos tempos. O projeto mapeia os jogos mais vendidos, dados de mercado e os maiores fenômenos comerciais da história, divididos cronologicamente por gerações de consoles, além de categorias exclusivas para computadores (PC), portáteis, jogos gratuitos (*Free-to-Play*), mercado *mobile* e o ranking histórico definitivo.
+Projeto de catálogo de jogos que começou como um site estático em HTML, CSS e JavaScript e foi migrado para uma aplicação full-stack com React no frontend, Python/FastAPI no backend e SQLite para persistência dos dados.
 
----
+## Executar o projeto do zero (Windows)
 
-## 🚀 Tecnologias Utilizadas
+O frontend e o backend são dois processos separados. Deixe os dois terminais abertos enquanto usa o site.
 
-* **HTML5**: Estruturação semântica e limpa de todas as páginas do sistema.
-* **CSS3**: Estilização personalizada, layout responsivo em grid, design system limpo e painel administrativo (CMS mockup).
-* **JavaScript**: Manipulação e interações fundamentais da interface.
+### Pré-requisitos
 
----
+- Python 3.12 ou 3.13 (Python 3.13 foi testado neste projeto)
+- Node.js 18 ou superior (o npm é instalado junto com o Node.js)
 
-## 📂 Estrutura do Projeto
+Baixe ou extraia o projeto e abra a pasta `gamehistory-react` no VS Code. Os comandos abaixo devem ser executados a partir da pasta raiz do projeto.
 
-O site adota uma arquitetura modular baseada em páginas estáticas independentes interligadas por um menu de navegação global (`navbar`):
+### 1. Iniciar o backend
 
-* `index.html` — Página inicial com o hub de navegação por gerações e categorias.
-* `geracao2.html` — 1ª e 2ª Gerações (Magnavox Odyssey, Atari 2600).
-* `geracao3.html` — 3ª Geração (NES / 8-bit).
-* `geracao4.html` — 4ª Geração (SNES, Mega Drive / 16-bit).
-* `geracao5.html` — 5ª Geração (PlayStation, Nintendo 64 / 32/64-bit).
-* `geracao6.html` — 6ª Geração (PlayStation 2, Xbox, GameCube).
-* `geracao7.html` — 7ª Geração (PS3, Xbox 360, Wii).
-* `geracao8.html` — 8ª Geração (PS4, Xbox One, Nintendo Switch).
-* `geracao9.html` — 9ª Geração (PS5, Xbox Series X|S).
-* `pc.html` — Panorama do mercado de computadores (*PC Master Race*).
-* `portateis.html` — O domínio clássico da Nintendo em consoles portáteis (Game Boy ao DS).
-* `f2p.html` — Fenômenos *Free-to-Play* e ecossistema de eSports no PC.
-* `mobile.html` — Gigantes de downloads e engajamento em smartphones e tablets.
-* `todos-os-tempos.html` — O ranking definitivo consolidando vendas globais de todas as plataformas.
-* `admin.html` — Mockup funcional de painel administrativo (CMS) para controle de cadastros.
-* `css/style.css` — Folha de estilos centralizada do projeto.
-* `img/` — Repositório local de mídias e capas dos jogos.
+Abra um terminal na pasta raiz do projeto e execute:
 
----
+```powershell
+cd backend
+py -3.13 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m uvicorn app.main:app --reload --port 8000
+```
 
-## 🛠️ Como Executar o Projeto Localmente
+Mantenha esse terminal aberto. A documentação interativa da API fica em <http://localhost:8000/docs>.
 
-1. Certifique-se de ter clonado ou baixado este repositório em sua máquina.
-2. Abra a pasta do projeto em seu editor de código preferido (como o **VS Code**).
-3. Utilize uma extensão de servidor local (como o **Live Server**) para abrir o arquivo `index.html` diretamente no seu navegador.
-4. Navegue livremente pelas gerações e plataformas através do site!
+> O comando seleciona a versão do Python usada pelo ambiente virtual. Se tiver somente Python 3.12 instalado, troque `-3.13` por `-3.12`. Evite Python 3.15 neste projeto por enquanto: nesta máquina, ele causou uma incompatibilidade ao importar o Pydantic. Se trocar a versão, recrie o ambiente virtual.
 
----
+No macOS ou Linux, os comandos do backend são:
 
-## 📊 Decisões de Arquitetura e Modelagem
+```bash
+cd backend
+python3.13 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m uvicorn app.main:app --reload --port 8000
+```
 
-* **Isolamento de Métricas:** Diferenciação clara entre o modelo tradicional de *cópias vendidas* (consoles e PC premium), *métricas de engajamento e jogadores ativos* (Free-to-Play) e *volume de downloads acumulados* (Mobile), garantindo rigidez analítica aos dados exibidos.
-* **Design Responsivo:** Grade de cards adaptável (`grid-template-columns`) otimizada para diferentes resoluções de tela.
+Se estiver usando Python 3.12, troque `python3.13` por `python3.12`.
+
+### 2. Iniciar o frontend
+
+Abra um segundo terminal na pasta raiz do projeto e execute:
+
+```powershell
+cd frontend
+npm install
+npm run dev
+```
+
+Abra no navegador o endereço informado pelo Vite, normalmente <http://localhost:5173>.
+
+### Endereços úteis
+
+- Aplicação: <http://localhost:5173>
+- Painel administrativo: <http://localhost:5173/admin>
+- Documentação da API: <http://localhost:8000/docs>
+- Lista de categorias da API: <http://localhost:8000/api/categorias>
+
+A API não possui uma página inicial na raiz. Por isso, acessar <http://localhost:8000/> e receber `{"detail":"Not Found"}` é normal; use `/docs` para abrir a documentação.
+
+## O que mudou na migração
+
+| Antes: frontend estático | Depois: aplicação full-stack |
+|---|---|
+| Páginas HTML separadas para cada categoria | Aplicação React com rotas e componentes reutilizáveis |
+| Conteúdo e listas mantidos nas próprias páginas | Dados de categorias e jogos fornecidos pela API Python |
+| CSS e JavaScript organizados por página | CSS Modules e estado/interações gerenciados pelos componentes React |
+| Sem persistência centralizada dos dados | Banco SQLite acessado pelo backend com SQLAlchemy |
+| Painel administrativo apenas visual | Cadastro, edição e exclusão de jogos persistidos no banco |
+
+### Tecnologias e responsabilidades
+
+- **React**: renderiza a interface e reutiliza componentes como navegação, cartões de jogos, formulários e tabelas.
+- **React Router**: apresenta a página inicial, as categorias (`/categoria/:slug`) e o painel (`/admin`) sem manter um HTML separado para cada página.
+- **Vite**: executa o servidor de desenvolvimento do frontend e encaminha as chamadas `/api` para o backend em `localhost:8000`.
+- **FastAPI**: disponibiliza a API REST usada pelo frontend.
+- **SQLAlchemy e SQLite**: modelam e armazenam categorias e jogos.
+- **Pydantic**: valida os dados enviados para criar ou editar jogos.
+
+O fluxo principal é: o componente React solicita os dados ao cliente HTTP do frontend; o Vite encaminha a chamada `/api` ao FastAPI; o backend consulta ou atualiza o SQLite e devolve os dados em JSON para a interface.
+
+Na primeira inicialização, o backend cria as tabelas e carrega os dados iniciais de `backend/data/seed.json` se o banco ainda não tiver categorias. O banco SQLite fica em `backend/gamehistory.db`.
+
+## Funcionalidades
+
+- Página inicial com acesso às categorias de jogos.
+- Páginas de categoria carregadas pela API, com busca por título.
+- Painel administrativo para listar, cadastrar, editar e excluir jogos.
+- Validação de dados no frontend e no backend.
+- Mensagens de carregamento, erro e confirmação das operações.
+
+## Estrutura do projeto
+
+```text
+backend/
+  app/
+    main.py       Rotas da API
+    models.py     Modelos das tabelas
+    schemas.py    Validação e formatos de entrada/saída
+    database.py   Conexão com SQLite
+    seed.py       Carga inicial dos dados
+  data/
+    seed.json     Categorias e jogos iniciais
+  requirements.txt
+frontend/
+  src/
+    api/          Chamadas HTTP para o backend
+    components/   Componentes reutilizáveis
+    pages/        Home, Categoria e Admin
+    styles/       Estilos globais e CSS Modules
+  package.json
+```
+
+## Observação
+
+O frontend depende do backend para carregar categorias e jogos. Se as páginas não carregarem, confirme que os dois terminais continuam abertos e que o backend iniciou sem erros.
